@@ -79,6 +79,10 @@ Incident Commander.
 
 \section*{Skills}
 
+% Tighter indentation for the Skills lists only; the group scopes the setting.
+\begingroup
+\setlist[itemize,1]{leftmargin=1.2em}
+\setlist[itemize,2]{leftmargin=1.2em,labelsep=0.5em}
 \begin{itemize}[noitemsep]
 \item SRE/DevOps
   \begin{itemize}[noitemsep]
@@ -99,16 +103,17 @@ Incident Commander.
   \end{itemize}
 \item Technologies:
   \begin{itemize}[noitemsep]
-  \item Operating Systems/Environments: Linux (Debian, Ubuntu, Red Hat), FreeBSD, MacOS X / MacOS, JunOS, Apple iOS
+  \item Operating Systems/Environments: Linux (Debian, Ubuntu, Red Hat, Talos), FreeBSD, MacOS X / MacOS, JunOS, Apple iOS
   \item Cloud Technologies: Containers, Container Orchestration (Google's Borg, Kubernetes), Terraform/OpenTofu
   \item CI/CD: GitHub Actions, Azure DevOps Pipelines, Gitlab CI, ArgoCD, Ansible/AWX
   \item Source Control: Piper (Google's Internal Perforce derivative), Git, Mercurial, Subversion, Perforce, CVS, RCS
-  \item AI Tooling: Claude, Claude Code, Gemini, Windsurf, ChatGPT, Custom MCPs
+  \item AI Tooling: Claude, Claude Code, Custom Skills, Custom MCP Servers
   \item Programming Languages: Go, Python (including Django Framework), Bash
   \item Query Languages: PromQL, BigQuery, SQL, JQL, KQL
   \item Markup Languages \& Documentation: HTML, Markdown, GraphViz DOT, D2, \LaTeX, Wiki
   \end{itemize}
-\end{itemize}  
+\end{itemize}
+\endgroup
 
 \section*{Professional Certifications}
 

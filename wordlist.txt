@@ -150,3 +150,8 @@ www
 Scalr
 Andromeda
 IAM
+Talos
+MCP
+setlist
+leftmargin
+labelsep
