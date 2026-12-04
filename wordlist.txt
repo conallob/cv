@@ -147,3 +147,6 @@ textbf
 usepackage
 vspace
 www
+Scalr
+Andromeda
+IAM
