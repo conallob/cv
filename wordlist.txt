@@ -156,3 +156,5 @@ setlist
 leftmargin
 labelsep
 topsep
+multicolumn
+tabcolsep
