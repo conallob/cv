@@ -147,3 +147,17 @@ textbf
 usepackage
 vspace
 www
+Scalr
+Andromeda
+IAM
+Talos
+MCP
+setlist
+leftmargin
+labelsep
+topsep
+multicolumn
+tabcolsep
+Agentic
+multicolsep
+NFDG
