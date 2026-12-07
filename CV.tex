@@ -20,6 +20,7 @@
 \renewcommand*\familydefault{\sfdefault} %% Only if the base font of the document is to be sans serif
 
 \setlength{\parindent}{0mm}
+\setlength{\multicolsep}{0pt} % no extra padding around two-column lists, so spacing matches other sections
 \fontsize{10}{18}
 
 \pagenumbering{gobble} % Disable page numbers
@@ -41,12 +42,13 @@
 \begingroup
   \centering
   \small
-      \href{mailto:conall@conall.net}{conall@conall.net} \\
-      +353 (0)87 9194139 \\
-      Dublin, Ireland $\cdot$ Hybrid/Remote \\
-      \href{https://www.conall.net}{www.conall.net} \\
-      \href{https://www.linkedin.com/in/conall}{linkedin.com/in/conall} \\
-      \vspace{5mm} %5mm vertical space
+  \setlength{\tabcolsep}{2em}
+  \begin{tabular}{cc}
+      \href{mailto:conall@conall.net}{conall@conall.net} & +353 (0)87 9194139 \\
+      \href{https://www.conall.net}{www.conall.net} & \href{https://www.linkedin.com/in/conall}{linkedin.com/in/conall} \\
+      Dublin, Ireland & Hybrid/Remote \\
+  \end{tabular}\\
+  \vspace{5mm} %5mm vertical space
   \normalsize
 \endgroup
 
@@ -57,14 +59,14 @@
 
 \section*{About}
 
-17 years at Google across Traffic, Websearch, Network Infrastructure, and
-Capacity Delivery, followed by Staff-level SRE roles at DocuSign and Crusoe.
-Over two decades designing and operating infrastructure at scale: global load
+20+ years as a practising SRE, including 17 years experience at Google when SRE Principles were being formed, working on teams including Traffic, Websearch, Network Infrastructure, and
+Capacity Delivery, followed by Staff-level SRE roles at DocuSign, Crusoe, and Andromeda AI.
+Designing and operating infrastructure at scale: global load
 balancing, large-scale distributed systems, distributed observability pipelines,
 and SDN. Repeatedly the founding engineer for new teams --- bootstrapping
 Google Network Infrastructure SRE, Google Capacity Delivery SRE, and Crusoe
 Dublin SRE from a standing start, building teams, practice, and culture each
-time. Authored 6,500+ code changes and reviewed 6,000+ --- consistently
+time. Authored 6,600+ code changes and reviewed 6,400+ --- consistently
 hands-on at every level of seniority.
 
 Deepest specialisation is observability: monitoring philosophy, PromQL
@@ -79,45 +81,85 @@ Incident Commander.
 
 \section*{Skills}
 
+\subsection*{SRE/DevOps/Software Engineering}
+
 \begin{itemize}[noitemsep]
-\item SRE/DevOps
-  \begin{itemize}[noitemsep]
   \item Designing, Monitoring, Debugging \& Re-Architecture of Large Scale Systems
-  \item Process Engineering, Workflow Definition/Optimisation, Automation Systems
+  \item Process Engineering, Workflow Definition/Optimisation, Toil Reduction, Automation Systems
   \item Continuous Integration/Continuous Delivery of Configuration \& Binary changes
   \item Incident Management (including User Facing \& Media Covered Events), Blameless Postmortems
   \item SRE Best Practices, Disaster Preparedness, User Interface (UI) \& User Experience (UX)
   \item Capacity Planning, Training, Technical Documentation
   \item Policy Formation \& Definition of Best Practices
-  \end{itemize}
-\item Soft Skills
-  \begin{itemize}[noitemsep]
-  \item Technical Leadership, Project Planning, Navigating Ambiguity, Mentoring
+\end{itemize}
+
+\subsection*{Soft Skills}
+
+\begin{itemize}[noitemsep]
+  \item Technical Leadership, Project Planning, Navigating Ambiguity, Stakeholder Management, Mentoring
   \item Cross Timezone Collaboration, Cross Team Collaboration, Time Management
-  \item Agile Planning and Execution, SDLC Process
+  \item Agile Planning and Execution, SDLC Process, Technical Interviewing, Negotiation
   \item Personal Organisation, Emotional Intelligence, Self Directed Learning
-  \item Technical Interviewing
-  \end{itemize}
-\item Technologies:
-  \begin{itemize}[noitemsep]
-  \item Operating Systems/Environments: Linux (Debian, Ubuntu, Red Hat), FreeBSD, MacOS X / MacOS, JunOS, Apple iOS
+\end{itemize}
+
+\subsection*{Technologies}
+
+\begin{itemize}[noitemsep]
+  \item Operating Systems/Environments: Linux (Debian, Ubuntu, Red Hat, Talos), FreeBSD, MacOS X / MacOS, JunOS, Apple iOS
   \item Cloud Technologies: Containers, Container Orchestration (Google's Borg, Kubernetes), Terraform/OpenTofu
   \item CI/CD: GitHub Actions, Azure DevOps Pipelines, Gitlab CI, ArgoCD, Ansible/AWX
   \item Source Control: Piper (Google's Internal Perforce derivative), Git, Mercurial, Subversion, Perforce, CVS, RCS
-  \item AI Tooling: Claude, Claude Code, Gemini, Windsurf, ChatGPT, Custom MCPs
+  \item AI Tooling: Claude, Claude Code, Agentic Skills Definitions, Agent Definition, Custom MCP Servers
   \item Programming Languages: Go, Python (including Django Framework), Bash
   \item Query Languages: PromQL, BigQuery, SQL, JQL, KQL
   \item Markup Languages \& Documentation: HTML, Markdown, GraphViz DOT, D2, \LaTeX, Wiki
-  \end{itemize}
-\end{itemize}  
+\end{itemize}
+
+\section*{Publications}
+
+\begin{itemize}[noitemsep]
+  \item Posts: \href{https://writings.conall.dev/posts/}{writings.conall.dev/posts/}
+  \item Documents: \href{https://writings.conall.dev/documents/}{writings.conall.dev/documents/}
+\end{itemize}
+
+\section*{Professional Certifications}
+
+\begin{multicols}{2}
+\begin{itemize}[noitemsep]
+  \item PagerDuty Incident Management
+  \item Kepner-Tregoe: Practitioner in Troubleshooting
+\end{itemize}
+\end{multicols}
 
 \newpage
 
+% Tighter space above bullet lists from here on, so each role stays compact.
+\setlist[itemize,1]{topsep=2pt}
+
 \section*{Employment History}
 
-\subsection*{Crusoe AI}
+\subsection*{Andromeda AI (September 2026 - December 2026)}
 
-\subsubsection*{Senior II Site Reliability Engineer (September 2024 - May 2026)}
+\subsubsection*{Member of Technical Staff - SRE}
+
+A neocloud provider spun out of the NFDG Venture Capital fund, serving recognisable names in the AI sector. Hired ahead of a reorganisation, as the incoming Tech Lead for the new SRE team.
+
+\begin{itemize}[noitemsep]
+	\item Owned monitoring and alerting for a GPU cloud; rebuilt alert routing as a label-driven state machine for paging
+		and tickets, and tuned hysteresis on 29 of the noisiest alerts, cutting their fires by 44\% in a 14-day replay
+		($\sim$870 fewer a week, $\sim$14\% of existing alert volume).
+	\item Sole engineer on SLO credits tooling, collaborating across two engineering teams, Customer Success and Legal;
+		delivered a contract-based credit engine and a redesigned dashboard UX, and replaced a custom alert-ingestion
+		tool with Vector.dev to restore data after a 22-day gap.
+	\item Drove infrastructure automation: advocated Scalr adoption (picked up by another team) and built a Terraform-based
+		secrets-management solution requiring no engineer IAM on the secret store.
+	\item Ran a Kubernetes resilience audit and landed 45+ changes (probes, disruption budgets, update strategies, image pinning)
+		across live and next-generation platforms; introduced canary deployments with automatic rollback.
+\end{itemize}
+
+\subsection*{Crusoe AI (September 2024 - May 2026)}
+
+\subsubsection*{Senior II Site Reliability Engineer}
 
 Crusoe.ai is a sustainable energy focused "neocloud" Cloud computing provider, operating in the AI infrastructure space. They provide bare-metal,
 VM and managed GPU-as-a-service solutions for LLM training and LLM Inference, powered by NVIDIA (H100, H200, B200, GB200, etc)
@@ -140,12 +182,12 @@ I was the first engineer and third employee hired outside of the US. Worked with
 		weighted TCP health checks and Kubernetes horizontal autoscaling --- eliminating repeated paging on OVN Controller turn-up
 		and achieving 10$\times$ SDN scalability.
 	\item Reached oncall readiness across 4 distinct rotations within 12 months, commanding 20+ incidents across Cloud Storage,
-		Incident Commander, and SDN --- reflecting consistent ability to absorb complex, unfamiliar systems rapidly.
+		Incident Commander, and SDN --- reflecting ability to absorb complex, unfamiliar systems rapidly.
 \end{itemize}
 
-\subsection*{DocuSign}
+\subsection*{DocuSign (September 2023 - March 2024)}
 
-\subsubsection*{Lead Site Reliability Engineer (September 2023 - March 2024)}
+\subsubsection*{Lead Site Reliability Engineer}
 
 Joined the fledgling TechOps SRE Organisation responsible for the reliability of DocuSign products and infrastructure,
 as their first member outside of the US.
@@ -156,7 +198,7 @@ as their first member outside of the US.
  	\item Advocated SRE and Engineering Best Practices across multiple business units by leading by example
 \end{itemize}
 
-\subsection*{Google}
+\subsection*{Google (June 2006 - July 2023)}
 
 \subsubsection*{Senior Site Reliability Engineer - Capacity Delivery (June 2021 - July 2023)}
 
@@ -232,25 +274,6 @@ the corporate network.
 	\item Identified \& executed numerous projects with a focus on toil reduction
 \end{itemize}
 
-\section*{Professional Certifications}
-
-\begin{multicols}{2}
-\begin{itemize}[noitemsep]
-  \item PagerDuty Incident Management
-  \item Kepner-Tregoe: Practitioner in Troubleshooting
-\end{itemize}
-\end{multicols}
-
-\section*{Volunteering}
-
-\begin{multicols}{2}
-\begin{itemize}[noitemsep]
-  \item Technical Contributor: Prometheus.io, Cloudprober
-  \item Technical Mentor: CoderDojo Bray
-  \item Port Maintainer: FreeBSD, MacPorts
-\end{itemize}
-\end{multicols}
-
 \section*{Earlier Career}
 
 \subsubsection*{Systems \& Network Administrator --- School of Mathematics, University of Dublin, Trinity College}
@@ -260,6 +283,15 @@ the corporate network.
 \begin{itemize}[noitemsep]
   \item BA(Mod) Hons in Computer Science --- University of Dublin, Trinity College
 \end{itemize}
+
+\section*{Volunteering}
+
+\begin{multicols}{2}
+\begin{itemize}[noitemsep]
+  \item Technical Contributor: Prometheus.io, Cloudprober
+  \item Port Maintainer: FreeBSD, MacPorts
+\end{itemize}
+\end{multicols}
 
 \section*{Interests}
 
